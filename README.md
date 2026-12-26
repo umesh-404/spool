@@ -20,8 +20,9 @@ Other sites that yt-dlp supports generally work too.
 
 ## Install
 
-Spool runs on 64-bit Windows 10 and 11. [Build the installer](#build-it-yourself), then run `Spool-Setup-1.0.1.exe`. You can
-install it just for yourself, which needs no administrator rights, or for everyone on the PC.
+Spool runs on 64-bit Windows 10 and 11. Download the installer from the
+[latest release](https://github.com/umesh-404/spool/releases/latest) and run it, or [build it yourself](#build-it-yourself). You
+can install it just for yourself, which needs no administrator rights, or for everyone on the PC.
 
 The installer isn't code-signed, so Windows SmartScreen may warn about an unknown publisher. Choose **More info**, then
 **Run anyway**, if you trust where you got it.
