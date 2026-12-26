@@ -1,0 +1,29 @@
+{
+  "yt-dlp": {
+    "version": "2026.12.12",
+    "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_win.zip",
+    "sha256": "838224680e56894d2873fad6441c29a6f52641d96f7ecfd03dd3c799be53a9d7",
+    "file": "yt-dlp-2026.12.12.zip",
+    "folder": "yt-dlp"
+  },
+  "deno": {
+    "version": "2.9.10",
+    "url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-pc-windows-msvc.zip",
+    "sha256": "a450f28de01bcad49005eb4a1963883e871c19a0a1f642292882e5d079f3482d",
+    "file": "deno-2.9.10.zip",
+    "extract": {
+      "deno.exe": "deno.exe"
+    }
+  },
+  "ffmpeg": {
+    "version": "9.1",
+    "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip",
+    "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+    "file": "ffmpeg-9.1-essentials.zip",
+    "extract": {
+      "ffmpeg-9.1-essentials_build/bin/ffmpeg.exe": "ffmpeg.exe",
+      "ffmpeg-9.1-essentials_build/bin/ffprobe.exe": "ffprobe.exe",
+      "ffmpeg-9.1-essentials_build/LICENSE": "FFMPEG-LICENSE.txt"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+appId: app.spool.downloader
+productName: Spool
+copyright: Spool contributors, MIT License
+directories: { output: release, buildResources: build }
+files: [dist/**, package.json, '!**/*.map']
+extraResources:
+  - { from: vendor/bin, to: bin, filter: ['**/*', '!.*.sha256'] }
+  - { from: LICENSE, to: LICENSE.txt }
+  - { from: THIRD-PARTY-NOTICES.md, to: THIRD-PARTY-NOTICES.md }
+electronLanguages: [en-US]
+npmRebuild: false
+publish: null
+win:
+  target: [{ target: nsis, arch: [x64] }]
+  icon: build/icon.ico
+nsis:
+  artifactName: Spool-Setup-${version}.exe
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false
+electronFuses:
+  runAsNode: false
+  enableCookieEncryption: true
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true

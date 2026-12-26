@@ -1,0 +1,36 @@
+{
+  "name": "spool",
+  "productName": "Spool",
+  "version": "1.0.1",
+  "description": "A Windows app that saves online videos in the best quality they come in.",
+  "license": "MIT",
+  "author": "Spool contributors",
+  "private": true,
+  "type": "module",
+  "main": "dist/main.cjs",
+  "packageManager": "pnpm@11.21.0",
+  "scripts": {
+    "tools": "node scripts/fetch-tools.mjs",
+    "icon": "electron scripts/make-icon.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "pnpm build && electron .",
+    "check": "tsc -p .",
+    "test": "vitest run --project unit",
+    "test:integration": "vitest run --project integration",
+    "test:e2e": "pnpm build && playwright test",
+    "dist": "pnpm tools && pnpm check && pnpm build && electron-builder --win"
+  },
+  "devDependencies": {
+    "@electron/fuses": "^2.1.3",
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "preact": "^11.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

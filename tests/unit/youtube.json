@@ -1,0 +1,23 @@
+{
+  "id": "abc", "title": "Ultrawide film", "channel": "Studio", "duration": 200, "extractor_key": "Youtube", "language": "en", "live_status": "not_live",
+  "webpage_url": "https://www.youtube.com/watch?v=abc", "thumbnail": "https://i.ytimg.com/vi/abc/maxresdefault.webp",
+  "subtitles": { "en": [{ "ext": "vtt", "name": "English" }], "live_chat": [{ "ext": "json" }] },
+  "automatic_captions": { "en-orig": [{ "ext": "vtt", "name": "English (Original)" }], "fr": [{ "ext": "vtt", "name": "French" }], "de": [{ "ext": "vtt", "name": "German" }] },
+  "formats": [
+    { "format_id": "sb0", "ext": "mhtml", "vcodec": "none", "acodec": "none", "format_note": "storyboard" },
+    { "format_id": "drm-1", "ext": "mp4", "vcodec": "avc1.640028", "acodec": "none", "height": 1080, "width": 1920, "has_drm": true },
+    { "format_id": "251-es", "ext": "webm", "vcodec": "none", "acodec": "opus", "abr": 130, "filesize": 3100000, "language": "es", "language_preference": -1 },
+    { "format_id": "140-drc", "ext": "m4a", "vcodec": "none", "acodec": "mp4a.40.2", "abr": 129, "filesize": 3200000, "language": "en", "language_preference": 10 },
+    { "format_id": "140", "ext": "m4a", "vcodec": "none", "acodec": "mp4a.40.2", "abr": 129, "filesize": 3200000, "language": "en", "language_preference": 10 },
+    { "format_id": "251", "ext": "webm", "vcodec": "none", "acodec": "opus", "abr": 130, "filesize": 3000000, "language": "en", "language_preference": 10 },
+    { "format_id": "18", "ext": "mp4", "vcodec": "avc1.42001E", "acodec": "mp4a.40.2", "width": 640, "height": 268, "fps": 24, "format_note": "360p", "filesize_approx": 9000000 },
+    { "format_id": "134", "ext": "mp4", "vcodec": "avc1.4D401E", "acodec": "none", "width": 640, "height": 268, "fps": 24, "format_note": "360p", "filesize": 5000000, "dynamic_range": "SDR" },
+    { "format_id": "299", "ext": "mp4", "vcodec": "avc1.64002A", "acodec": "none", "width": 1920, "height": 804, "fps": 60, "format_note": "1080p60", "filesize": 60000000, "dynamic_range": "SDR" },
+    { "format_id": "303", "ext": "webm", "vcodec": "vp9", "acodec": "none", "width": 1920, "height": 804, "fps": 60, "format_note": "1080p60", "filesize": 50000000, "dynamic_range": "SDR" },
+    { "format_id": "315", "ext": "webm", "vcodec": "vp9", "acodec": "none", "width": 3840, "height": 1608, "fps": 60, "format_note": "2160p60", "filesize": 400000000, "dynamic_range": "SDR" },
+    { "format_id": "401", "ext": "mp4", "vcodec": "av01.0.13M.08", "acodec": "none", "width": 3840, "height": 1608, "fps": 60, "format_note": "2160p60", "filesize": 300000000, "dynamic_range": "SDR" },
+    { "format_id": "337", "ext": "webm", "vcodec": "vp9.2", "acodec": "none", "width": 3840, "height": 1608, "fps": 60, "format_note": "2160p60 HDR", "filesize": 420000000, "dynamic_range": "HDR10" },
+    { "format_id": "571", "ext": "mp4", "vcodec": "av01.0.16M.08", "acodec": "none", "width": 7680, "height": 3216, "fps": 60, "format_note": "4320p60", "tbr": 60000, "dynamic_range": "SDR" },
+    { "format_id": "702", "ext": "mp4", "vcodec": "av01.0.17M.10", "acodec": "none", "width": 7680, "height": 3216, "fps": 60, "format_note": "4320p60 HDR", "tbr": 80000, "dynamic_range": "HDR10" }
+  ]
+}
